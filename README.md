@@ -2,6 +2,6 @@
 okay
 dr dom
 spidy
-huom;
+huom;om
 boer
 kokoko
